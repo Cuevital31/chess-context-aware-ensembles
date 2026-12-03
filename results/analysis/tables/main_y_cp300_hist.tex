@@ -1,0 +1,29 @@
+\begin{table}[h]
+\caption{Pooled out-of-fold AUC, 300cp label, paper + in-game history features}\label{tab:main_y_cp300_hist}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Band & HGB & VOTE & STACK & STACK\_CTX & DBWS & A3\_STACK & A3 \\
+\midrule
+1700-2200 & 0.7774 & 0.7725 & 0.7781 & \textbf{0.7782} & 0.7782 & 0.7782 & 0.7782 \\
+2201-2700 & 0.7934 & 0.7904 & 0.7943 & \textbf{0.7945} & 0.7945 & 0.7944 & 0.7943 \\
+2700+ & 0.8453 & 0.8427 & 0.8458 & \textbf{0.8461} & 0.8461 & 0.8458 & 0.8460 \\
+\botrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\caption{Paired $\Delta$AUC with 95\% player-cluster bootstrap CIs (hist)}\label{tab:main_y_cp300_hist-contrasts}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Contrast & 1700-2200 & 2201-2700 & 2700+ \\
+\midrule
+STACK $-$ VOTE & +0.0056 [+0.0053, +0.0060] & +0.0039 [+0.0035, +0.0042] & +0.0031 [+0.0028, +0.0035] \\
+DBWS $-$ STACK & +0.0001 [-0.0000, +0.0002] & +0.0001 [+0.0000, +0.0002] & +0.0003 [+0.0002, +0.0004] \\
+STACK\_CTX $-$ STACK & +0.0001 [+0.0000, +0.0002] & +0.0001 [+0.0001, +0.0002] & +0.0003 [+0.0002, +0.0004] \\
+DBWS $-$ STACK\_CTX & -0.0000 [-0.0001, +0.0000] & -0.0000 [-0.0000, +0.0000] & -0.0000 [-0.0001, +0.0001] \\
+A3\_STACK $-$ STACK & +0.0000 [-0.0000, +0.0000] & +0.0000 [+0.0000, +0.0001] & -0.0000 [-0.0001, -0.0000] \\
+A3 $-$ DBWS & +0.0000 [-0.0000, +0.0001] & -0.0001 [-0.0002, -0.0000] & -0.0001 [-0.0001, +0.0000] \\
+A3 $-$ A3\_STACK & +0.0001 [-0.0000, +0.0002] & -0.0000 [-0.0001, +0.0001] & +0.0003 [+0.0001, +0.0004] \\
+\botrule
+\end{tabular}
+\end{table}

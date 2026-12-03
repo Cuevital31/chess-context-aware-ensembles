@@ -1,0 +1,29 @@
+\begin{table}[h]
+\caption{Pooled out-of-fold AUC, win-probability label, paper features (purged player-level CV)}\label{tab:main_y_wp_paper}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Band & HGB & VOTE & STACK & STACK\_CTX & DBWS & A3\_STACK & A3 \\
+\midrule
+1700-2200 & 0.8757 & 0.8728 & 0.8765 & 0.8768 & 0.8769 & 0.8791 & \textbf{0.8793} \\
+2201-2700 & 0.8658 & 0.8626 & 0.8663 & 0.8665 & 0.8666 & 0.8692 & \textbf{0.8696} \\
+2700+ & 0.8744 & 0.8725 & 0.8751 & 0.8760 & 0.8761 & 0.8795 & \textbf{0.8800} \\
+\botrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\caption{Paired $\Delta$AUC with 95\% player-cluster bootstrap CIs (purged player-level CV)}\label{tab:main_y_wp_paper-contrasts}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Contrast & 1700-2200 & 2201-2700 & 2700+ \\
+\midrule
+STACK $-$ VOTE & +0.0036 [+0.0033, +0.0039] & +0.0037 [+0.0033, +0.0039] & +0.0026 [+0.0022, +0.0029] \\
+DBWS $-$ STACK & +0.0004 [+0.0003, +0.0005] & +0.0004 [+0.0002, +0.0005] & +0.0011 [+0.0008, +0.0013] \\
+STACK\_CTX $-$ STACK & +0.0003 [+0.0002, +0.0004] & +0.0003 [+0.0002, +0.0004] & +0.0009 [+0.0007, +0.0011] \\
+DBWS $-$ STACK\_CTX & +0.0001 [+0.0000, +0.0001] & +0.0001 [+0.0000, +0.0001] & +0.0001 [-0.0000, +0.0002] \\
+A3\_STACK $-$ STACK & +0.0026 [+0.0023, +0.0029] & +0.0029 [+0.0025, +0.0033] & +0.0044 [+0.0038, +0.0049] \\
+A3 $-$ DBWS & +0.0024 [+0.0020, +0.0028] & +0.0029 [+0.0025, +0.0034] & +0.0038 [+0.0033, +0.0044] \\
+A3 $-$ A3\_STACK & +0.0002 [+0.0000, +0.0003] & +0.0004 [+0.0002, +0.0006] & +0.0005 [+0.0002, +0.0008] \\
+\botrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,20 @@
+# data (contain Lichess usernames; not redistributed)
+data/raw_games/
+data/features/
+data/features_dedup/
+data/cache/
+*.pgn
+*.pgn.zst
+*.csv
+!data/game_manifest.csv.gz
+# out-of-fold predictions contain usernames
+results/runs/*__oof.parquet
+*.parquet
+# python / OS
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+logs/
+*.log

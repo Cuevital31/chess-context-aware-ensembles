@@ -1,0 +1,29 @@
+\begin{table}[h]
+\caption{Pooled out-of-fold AUC, 300cp label, context-blind base models}\label{tab:main_y_cp300_blind}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Band & HGB & VOTE & STACK & STACK\_CTX & DBWS & A3\_STACK & A3 \\
+\midrule
+1700-2200 & 0.6236 & 0.6170 & 0.6236 & 0.6977 & 0.7023 & 0.6364 & \textbf{0.7068} \\
+2201-2700 & 0.6420 & 0.6370 & 0.6422 & 0.7144 & 0.7189 & 0.6571 & \textbf{0.7235} \\
+2700+ & 0.7087 & 0.7038 & 0.7089 & 0.7644 & 0.7679 & 0.7279 & \textbf{0.7750} \\
+\botrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\caption{Paired $\Delta$AUC with 95\% player-cluster bootstrap CIs (blind)}\label{tab:main_y_cp300_blind-contrasts}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Contrast & 1700-2200 & 2201-2700 & 2700+ \\
+\midrule
+STACK $-$ VOTE & +0.0066 [+0.0060, +0.0073] & +0.0051 [+0.0044, +0.0059] & +0.0051 [+0.0042, +0.0062] \\
+DBWS $-$ STACK & +0.0788 [+0.0771, +0.0806] & +0.0768 [+0.0748, +0.0787] & +0.0590 [+0.0566, +0.0618] \\
+STACK\_CTX $-$ STACK & +0.0741 [+0.0723, +0.0759] & +0.0722 [+0.0701, +0.0741] & +0.0555 [+0.0531, +0.0583] \\
+DBWS $-$ STACK\_CTX & +0.0047 [+0.0044, +0.0050] & +0.0046 [+0.0042, +0.0050] & +0.0035 [+0.0030, +0.0040] \\
+A3\_STACK $-$ STACK & +0.0129 [+0.0121, +0.0137] & +0.0150 [+0.0141, +0.0158] & +0.0190 [+0.0177, +0.0203] \\
+A3 $-$ DBWS & +0.0044 [+0.0041, +0.0048] & +0.0046 [+0.0041, +0.0053] & +0.0071 [+0.0062, +0.0081] \\
+A3 $-$ A3\_STACK & +0.0703 [+0.0686, +0.0722] & +0.0664 [+0.0646, +0.0683] & +0.0472 [+0.0450, +0.0497] \\
+\botrule
+\end{tabular}
+\end{table}
