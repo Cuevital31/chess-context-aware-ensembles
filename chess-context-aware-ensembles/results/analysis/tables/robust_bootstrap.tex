@@ -1,0 +1,24 @@
+\begin{table}[h]
+\caption{Sensitivity of the paired contrasts to the bootstrap clustering scheme (cp300, paper features, purged split). $\Delta$AUC and 95\% CIs in units of $10^{-3}$; $B=500$. Player: Poisson weights per mover (main analysis); game: weights per game; two-way: product of the mover's and the opponent's weights.}\label{tab:robustboot}
+\footnotesize\setlength{\tabcolsep}{3pt}%
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Band & Contrast & $\Delta$ & Player & Game & Two-way \\
+\midrule
+1700--2200 & DBWS$-$STACK & +0.9 & [+0.7, +1.1] & [+0.7, +1.1] & [+0.5, +1.3] \\
+1700--2200 & STACK\_CTX$-$STACK & +0.8 & [+0.6, +0.9] & [+0.6, +0.9] & [+0.5, +1.0] \\
+1700--2200 & DBWS$-$STACK\_CTX & +0.2 & [+0.1, +0.2] & [+0.1, +0.2] & [$-$0.0, +0.3] \\
+1700--2200 & A3$-$DBWS & +1.4 & [+1.1, +1.6] & [+1.1, +1.6] & [+0.9, +1.8] \\
+\addlinespace
+2201--2700 & DBWS$-$STACK & +0.9 & [+0.6, +1.1] & [+0.6, +1.1] & [+0.4, +1.3] \\
+2201--2700 & STACK\_CTX$-$STACK & +0.8 & [+0.6, +1.0] & [+0.6, +1.0] & [+0.5, +1.1] \\
+2201--2700 & DBWS$-$STACK\_CTX & +0.1 & [$-$0.0, +0.2] & [$-$0.0, +0.2] & [$-$0.1, +0.3] \\
+2201--2700 & A3$-$DBWS & +2.1 & [+1.8, +2.3] & [+1.8, +2.3] & [+1.5, +2.6] \\
+\addlinespace
+2700+ & DBWS$-$STACK & +3.0 & [+2.5, +3.6] & [+2.6, +3.5] & [+2.1, +3.9] \\
+2700+ & STACK\_CTX$-$STACK & +2.7 & [+2.3, +3.0] & [+2.3, +3.0] & [+2.0, +3.3] \\
+2700+ & DBWS$-$STACK\_CTX & +0.4 & [+0.2, +0.6] & [+0.2, +0.6] & [+0.0, +0.7] \\
+2700+ & A3$-$DBWS & +3.5 & [+2.8, +4.2] & [+2.9, +4.1] & [+2.1, +5.4] \\
+\botrule
+\end{tabular}
+\end{table}

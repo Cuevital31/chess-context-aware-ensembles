@@ -1,0 +1,87 @@
+Loading dataset...
+  4,547,640 rows
+
+======================================================================
+1700-2200  (threshold=300cp)
+======================================================================
+n=1,044,318  players=13,006  blunder_rate(300cp)=9.86%  (vs 150cp=20.50%)
+  --- Fold 0 ---
+    STATIC=0.7427  A1=0.7424  A2=0.7427  A3=0.7443
+  --- Fold 1 ---
+    STATIC=0.7432  A1=0.7431  A2=0.7432  A3=0.7439
+  --- Fold 2 ---
+    STATIC=0.7410  A1=0.7409  A2=0.7410  A3=0.7423
+  --- Fold 3 ---
+    STATIC=0.7445  A1=0.7443  A2=0.7445  A3=0.7456
+  --- Fold 4 ---
+    STATIC=0.7423  A1=0.7426  A2=0.7423  A3=0.7437
+
+  Saved to data/features_dedup/ablation_results_final_300cp/1700-2200_final_results_300cp.json
+  Figures saved to data/features_dedup/figures_300cp/
+
+======================================================================
+2201-2700  (threshold=300cp)
+======================================================================
+n=1,126,287  players=10,118  blunder_rate(300cp)=6.87%  (vs 150cp=16.12%)
+  --- Fold 0 ---
+    STATIC=0.7537  A1=0.7534  A2=0.7537  A3=0.7555
+  --- Fold 1 ---
+    STATIC=0.7565  A1=0.7565  A2=0.7565  A3=0.7581
+  --- Fold 2 ---
+    STATIC=0.7584  A1=0.7582  A2=0.7584  A3=0.7598
+  --- Fold 3 ---
+    STATIC=0.7576  A1=0.7570  A2=0.7576  A3=0.7594
+  --- Fold 4 ---
+    STATIC=0.7563  A1=0.7561  A2=0.7563  A3=0.7579
+
+  Saved to data/features_dedup/ablation_results_final_300cp/2201-2700_final_results_300cp.json
+  Figures saved to data/features_dedup/figures_300cp/
+
+======================================================================
+2700+  (threshold=300cp)
+======================================================================
+n=1,214,605  players=3,111  blunder_rate(300cp)=3.82%  (vs 150cp=9.92%)
+  --- Fold 0 ---
+    STATIC=0.7978  A1=0.7970  A2=0.7978  A3=0.8003
+  --- Fold 1 ---
+    STATIC=0.8013  A1=0.8013  A2=0.8013  A3=0.8035
+  --- Fold 2 ---
+    STATIC=0.8059  A1=0.8052  A2=0.8059  A3=0.8080
+  --- Fold 3 ---
+    STATIC=0.7980  A1=0.7972  A2=0.7980  A3=0.7999
+  --- Fold 4 ---
+    STATIC=0.7997  A1=0.7991  A2=0.7997  A3=0.8018
+
+  Saved to data/features_dedup/ablation_results_final_300cp/2700plus_final_results_300cp.json
+  Figures saved to data/features_dedup/figures_300cp/
+
+
+======================================================================
+FINAL SUMMARY - 300cp threshold
+======================================================================
+
+--- 1700-2200 ---  n=1,044,318  players=13,006  blunder_rate=9.86%
+  STATIC AUC=0.7427  A1=0.7427  A2=0.7427  A3=0.7440
+  HGB beta <5s->:30s: 0.711 -> 0.855
+  Disagreement gain (STATIC) lowest->highest bucket: +0.0044 -> +0.0092
+  Disagreement gain (A3) lowest->highest bucket: +0.0049 -> +0.0116
+
+--- 2201-2700 ---  n=1,126,287  players=10,118  blunder_rate=6.87%
+  STATIC AUC=0.7565  A1=0.7562  A2=0.7565  A3=0.7581
+  HGB beta <5s->:30s: 0.743 -> 0.911
+  Disagreement gain (STATIC) lowest->highest bucket: +0.0058 -> +0.0087
+  Disagreement gain (A3) lowest->highest bucket: +0.0067 -> +0.0136
+
+--- 2700+ ---  n=1,214,605  players=3,111  blunder_rate=3.82%
+  STATIC AUC=0.8005  A1=0.8000  A2=0.8005  A3=0.8027
+  HGB beta <5s->:30s: 0.717 -> 0.886
+  Disagreement gain (STATIC) lowest->highest bucket: +0.0076 -> +0.0139
+  Disagreement gain (A3) lowest->highest bucket: +0.0086 -> +0.0209
+
+All JSON results in: data/features_dedup/ablation_results_final_300cp
+All figures in: data/features_dedup/figures_300cp
+
+
+======================================================================
+150cp vs 300cp - QUICK COMPARISON
+======================================================================

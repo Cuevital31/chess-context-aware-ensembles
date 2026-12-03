@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Where Should Context Go? Context-aware ensembles for human blunder prediction (code)"
+type: software
+authors:
+  - family-names: "Cüvitoğlu"
+    given-names: "Ali"
+    affiliation: "Adana Alparslan Türkeş Science and Technology University"
+repository-code: "https://github.com/Cuevital31/chess-context-aware-ensembles"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Where Should Context Go? Context-Aware Ensemble Weighting for Human Blunder Prediction in Blitz Chess at Scale"
+  authors:
+    - family-names: "Cüvitoğlu"
+      given-names: "Ali"
+  status: unpublished
+  year: 2026
